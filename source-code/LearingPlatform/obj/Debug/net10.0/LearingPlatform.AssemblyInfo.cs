@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LearingPlatform")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cafb113d7376088f6e028d6a304c309efd416c4a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85a8f1c9502e4af4b01faa4f1bb0c9a6243f4121")]
 [assembly: System.Reflection.AssemblyProductAttribute("LearingPlatform")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LearingPlatform")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
