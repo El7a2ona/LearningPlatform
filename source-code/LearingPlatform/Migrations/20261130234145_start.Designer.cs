@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace LearingPlatform.Migrations
 {
     [DbContext(typeof(ProgrammingEduDbContext))]
-    [Migration("20261130232056_Start")]
-    partial class Start
+    [Migration("20261130234145_start")]
+    partial class start
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
