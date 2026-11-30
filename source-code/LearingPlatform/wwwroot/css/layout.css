@@ -1,0 +1,13 @@
+/* Layer 3 - Layout: containers and section helpers. */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+.container--wide { max-width: 1320px; }
+.stack > * + * { margin-block-start: var(--stack-gap, var(--space-3)); }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}

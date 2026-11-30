@@ -1,0 +1,10 @@
+/* Component: card (.card). Variants: --mint, --elevated, --soft. */
+.card {
+  border: var(--border-width) solid var(--color-outline);
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+}
+.card--mint { background: var(--color-mint); }
+.card--elevated { box-shadow: var(--shadow-feature); }
+.card--landing { box-shadow: var(--shadow-landing); }
+.card--soft { background: var(--color-mint-soft); border-color: var(--color-teal); }

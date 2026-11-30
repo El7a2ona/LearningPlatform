@@ -1,0 +1,16 @@
+/* Component: button (.btn). Variants: --mint, --peach, --white, --block. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--color-outline);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-action);
+  font-family: var(--font-display); font-size: var(--text-action); line-height: 1.2;
+  color: var(--color-navy); white-space: nowrap;
+}
+.btn--mint { background: var(--color-mint); }
+.btn--peach { background: var(--color-peach); }
+.btn--white { background: var(--color-white); }
+.btn--pill { border-radius: var(--radius-pill); }
+.btn--block { display: flex; width: 100%; }
+.btn--lg { padding-block: var(--space-3); font-size: 26px; }

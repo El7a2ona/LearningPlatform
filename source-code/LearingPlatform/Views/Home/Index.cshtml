@@ -2,7 +2,140 @@
     ViewData["Title"] = "Home Page";
 }
 
+
+<div class="container" style="padding-bottom: 100px">
+  <div class="hero__grid">
+    <div>
+      <h1 class="hero__title">
+        <div class="outlined outlined--navy">Learn Today,</div>
+        <div class="outlined outlined--peach">Build Tomorrow.</div>
+      </h1>
+      <p class="hero__text">Learn to think, build and solve with coding courses made for secondary school. Small steps today. Possibilities for tomorrow.</p>
+      <div class="hero__actions">
+        <a class="btn btn--mint" href="auth/student-registration.html">Start Learning Free →</a>
+        <a class="btn btn--peach" href="student/course-catalog.html">View Courses</a>
+      </div>
+    </div>
+
+    @* <article class="card card--mint card--landing module"> *@
+    @*   <div class="module__head"> *@
+    @*     <img class="module__icon" src="~/assets/icons/clapperboard.png" alt=""> *@
+    @*     <div> *@
+    @*       <h2 class="module__title">Module 1</h2> *@
+    @*       <p class="module__meta">3 Lecture - 2 Quizzes</p> *@
+    @*     </div> *@
+    @*   </div> *@
+    @*   <p class="module__label">Available Modules:</p> *@
+    @*   <div class="progress" style="--value: 12%"> *@
+    @*     <div class="progress__track"> *@
+    @*       <div class="progress__bar"></div></div> *@
+    @*     <span>12%</span> *@
+    @*   </div> *@
+    @*   <a class="btn btn--white btn--pill btn--block btn--lg" href="~/student/module-overview.html">View Course</a> *@
+    @* </article> *@
+  </div>
+</div>
+
+<div class="strip" id="about">
+  <div class="container container--wide strip__inner">
+    <span>A learning community built with educators</span>
+    <span>1st Secondary</span>
+    <span>2nd Secondary</span>
+  </div>
+</div>
+
+
+<div class="container">
+<main role="main" class="pb-3">
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+  <section class="section">
+    <div class="container container--wide">
+      <h2 class="section__title outlined outlined--peach">How It Works</h2>
+      <ol class="steps" style="list-style:none;padding:0;margin-bottom:0">
+        <li class="card card--mint step">
+          <span class="step__num">1</span>
+          <h3 class="step__title">Find Your Course</h3>
+          <p class="step__text">Join your school class or explore a beginner-friendly learning path.</p>
+        </li>
+        <li class="card card--mint step">
+          <span class="step__num">2</span>
+          <h3 class="step__title">Try For Yourself</h3>
+          <p class="step__text">Read a little, code a little. Get hints and build understanding as you go.</p>
+        </li>
+        <li class="card card--mint step">
+          <span class="step__num">3</span>
+          <h3 class="step__title">Show what u know</h3>
+          <p class="step__text">Complete quizzes &amp; assignments, then use feedback to take ur next step</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="teachers">
+    <div class="container container--wide">
+      <h2 class="section__title outlined outlined--peach">One Learning Journey...</h2>
+      <h3 class="section__title--sub outlined outlined--navy" style="margin-top:var(--space-3)">A Whole Support team</h3>
+      <div class="audiences">
+        <article class="card card--mint audience">
+          <img class="audience__icon" src="../assets/icons/graduation-cap.png" alt="">
+          <h4 class="audience__title">For Teachers</h4>
+          <p class="audience__text">Plan lessons, spot who needs support and give feedback that moves learning forward.</p>
+          <a class="audience__link" href="teacher/dashboard.html">Explore Teaching Tools→</a>
+        </article>
+        <article class="card card--mint audience">
+          <img class="audience__icon" src="../assets/icons/handshake.png" alt="">
+          <h4 class="audience__title">For Guardians</h4>
+          <p class="audience__text">See your child’s progress and upcoming deadlines, without looking over their shoulder.</p>
+          <a class="audience__link" href="guardian/dashboard.html">See Guardian Access→</a>
+        </article>
+        <article class="card card--mint audience">
+          <img class="audience__icon" src="../assets/icons/school.png" alt="">
+          <h4 class="audience__title">For Students</h4>
+          <p class="audience__text">Keep courses, quizzes and assignments organized in one school workspace.</p>
+          <a class="audience__link" href="student/dashboard.html">Explore Students Tools→</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip privacy">
+    <div class="container container--wide privacy__inner">
+      <div>
+        <p class="privacy__title">Built for Learning Designed With Care</p>
+        <p class="privacy__text">School-managed access, clear permissions and private learner progress. No public student profiles.</p>
+      </div>
+      <a class="btn btn--peach" href="#privacy">Our Privacy Approach</a>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container container--wide">
+      <h2 class="section__title outlined outlined--peach">Confidence, one “aha!” at a time.</h2>
+      <div class="quotes">
+        <figure class="card quote">
+          <blockquote class="quote__text" style="margin:0">“The small exercises made loops finally click. I went from copying code to understanding why it works.”</blockquote>
+          <figcaption class="quote__author">Amira K.</figcaption>
+        </figure>
+        <figure class="card quote">
+          <blockquote class="quote__text" style="margin:0">“I can see the misconception before the next lesson. Feedback is now a conversation, not just a mark.”</blockquote>
+          <figcaption class="quote__author">Maya Chen</figcaption>
+        </figure>
+        <figure class="card quote">
+          <blockquote class="quote__text" style="margin:0">“I know what Alex is working towards and when to offer a nudge. It feels supportive, not intrusive.”</blockquote>
+          <figcaption class="quote__author">Jordan Morgan</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container container--wide">
+      <h2 class="section__title--sub outlined outlined--peach" style="font-size:52px">A few things you might be wondering.</h2>
+      <div class="faq__item"><h3 class="faq__q">Do I need any coding experience?</h3><p class="faq__a">Not at all. Our beginner paths start with the basics and let you practise at your own pace.</p></div>
+      <div class="faq__item"><h3 class="faq__q">How do I join my school class?</h3><p class="faq__a">Create a student account with your class code, or use the invitation from your teacher.</p></div>
+      <div class="faq__item"><h3 class="faq__q">Can my guardian see my work?</h3><p class="faq__a">Linked guardians see progress, deadlines and teacher feedback for their own children only. Your teacher manages access.</p></div>
+    </div>
+  </section>
+</div>
+</main>
 </div>

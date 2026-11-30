@@ -1,0 +1,9 @@
+/* Component: simple top bar (.topbar) used on authentication pages. */
+.topbar { background: var(--color-canvas); border-bottom: 1px solid var(--color-line-soft); }
+.topbar__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  min-height: 79px; font-size: var(--text-body); color: var(--color-muted);
+}
+.topbar__brand { font-family: var(--font-display); font-size: 34px; color: var(--color-navy); letter-spacing: .04em; }
+.topbar__links { display: flex; gap: var(--space-4); }
+.topbar__links a:last-child { color: var(--color-body); }

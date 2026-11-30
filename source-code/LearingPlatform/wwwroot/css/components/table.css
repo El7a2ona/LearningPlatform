@@ -1,0 +1,11 @@
+/* Component: data table (.table) and small status helpers. */
+.table { width: 100%; border-collapse: collapse; margin-top: var(--space-3); font-size: 11px; color: var(--color-muted); }
+.table th { padding: 10px var(--space-3); background: var(--color-mint-soft); font-size: 9px; font-weight: 700; letter-spacing: .08em; text-align: left; text-transform: uppercase; color: var(--color-body); }
+.table td { padding: var(--space-3); border-bottom: 1px solid var(--color-line-soft); }
+.table td:first-child { color: var(--color-body); }
+.table strong { color: var(--color-body); }
+.table-wrap { overflow-x: auto; }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+.score-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); padding-block: var(--space-2); font-size: 11px; color: var(--color-body); }
+.score-row small { display: block; font-size: 9px; color: var(--color-muted); }
+.score-row--peach .tag { border-color: var(--color-peach); background: #FFF1E6; }

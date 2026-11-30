@@ -1,0 +1,55 @@
+/* Layer 1 - Tokens: single source of truth. Values taken from "08 Shared / Foundations". */
+:root {
+  /* Brand palette */
+  --color-mint: #BEE3DB;          /* navigation, surfaces */
+  --color-peach: #FFD6BA;         /* primary action */
+  --color-navy: #555B6E;          /* outline and headings */
+  --color-teal: #89B0AE;          /* focus and progress */
+  --color-canvas: #FAF9F9;        /* page background */
+  --color-body: #394153;          /* readable text */
+  --color-muted: #69738C;         /* metadata */
+  --color-error: #A43F3F;         /* error (screens use #A43F3F; Foundations lists #A44945) */
+  --color-error-soft: #FFF2F0;    /* error panel background */
+  --color-mint-soft: #EDF5F2;     /* soft info surface */
+  --color-line-soft: #DDE3E7;     /* dividers */
+  --color-white: #FFFFFF;
+  /* Used only in the landing design */
+  --color-outline: #1E1E1E;
+  --color-strip: #D4D4D4;
+  --color-testimonial: #89B0AE;
+
+  /* Typography */
+  --font-display: "Iceland", "Inter", sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+  --font-code: "Roboto Mono", monospace;
+  --text-page: 37px;
+  --text-section: 27px;
+  --text-action: 20px;
+  --text-body: 13px;
+  --text-meta: 11px;
+  --leading-body: 1.55;
+
+  /* Space scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+
+  /* Radius */
+  --radius-control: 9px;
+  --radius-card: 14px;
+  --radius-pill: 100px;
+
+  /* Border and hard shadows (no blur) */
+  --border-width: 1.2px;
+  --shadow-action: 4px 4px 0 var(--color-navy);
+  --shadow-feature: 6px 6px 0 var(--color-navy);
+  --shadow-landing: 12px 12px 0 var(--color-navy);
+
+  /* Layout */
+  --container: 1180px;
+  --bp-tablet: 834px;
+  --bp-mobile: 480px;
+}

@@ -1,0 +1,62 @@
+/* Components: chip, input, field, alert, checkbox row. */
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 7px 14px;
+  border: var(--border-width) solid var(--color-navy);
+  border-radius: var(--radius-pill);
+  background: var(--color-canvas); color: var(--color-body); font-size: 12px; line-height: 1.2;
+}
+.chip--selected { background: var(--color-mint); font-weight: 600; }
+.chip-group { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+.field__label { display: block; margin-bottom: 6px; font-size: var(--text-body); font-weight: 700; color: var(--color-body); }
+.field__control, select.field__control {
+  display: flex; align-items: center; justify-content: space-between; width: 100%;
+  min-height: 40px; padding: 0 var(--space-3);
+  border: var(--border-width) solid var(--color-navy);
+  border-radius: var(--radius-control);
+  background: var(--color-canvas); color: var(--color-body); font-size: var(--text-body);
+}
+.field__control--focus { border: 2px solid var(--color-teal); }
+.field__control--error { border-color: var(--color-error); }
+.field__hint { margin-top: 6px; font-size: var(--text-meta); color: var(--color-muted); }
+.field__error { margin-top: 6px; font-size: var(--text-meta); color: var(--color-error); }
+
+.check { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; }
+.check__box {
+  width: 11px; height: 11px; border-radius: 2px; background: var(--color-muted);
+  display: inline-block; position: relative;
+}
+.check__box::after {
+  content: ""; position: absolute; left: 3px; top: 0; width: 3px; height: 7px;
+  border: solid var(--color-white); border-width: 0 1.5px 1.5px 0; transform: rotate(40deg);
+}
+.alert {
+  padding: var(--space-3);
+  border: 1px solid var(--color-teal); border-radius: var(--radius-control);
+  background: var(--color-mint-soft); font-size: var(--text-meta); color: var(--color-muted);
+}
+.alert__title { margin-bottom: 4px; font-size: 12px; font-weight: 700; color: var(--color-body); }
+.badge {
+  display: inline-block; padding: 3px 10px;
+  border: 1px solid var(--color-teal); border-radius: var(--radius-pill);
+  background: var(--color-mint-soft); font-size: 10px; font-weight: 700; letter-spacing: .02em; color: var(--color-body);
+}
+
+/* Form layout and extra controls */
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.form-fields > * + * { margin-top: var(--space-3); }
+.field__control--plain { border-color: var(--color-navy); }
+.select { position: relative; display: block; }
+.select select { appearance: none; padding-right: 36px; }
+.select::after { content: "▾"; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 9px; pointer-events: none; }
+.alert--error { border-color: var(--color-error); background: var(--color-error-soft); }
+.alert--error .alert__title { color: var(--color-error); }
+.otp { display: flex; gap: var(--space-3); margin-top: var(--space-2); }
+.otp__digit {
+  display: grid; place-items: center; width: 56px; height: 62px;
+  border: var(--border-width) solid var(--color-error); border-radius: var(--radius-control);
+  font-family: var(--font-display); font-size: 30px; color: var(--color-navy);
+}
+.otp__digit--focus { border-color: var(--color-teal); }
+@media (max-width: 834px) { .field-row { grid-template-columns: 1fr; gap: var(--space-3); } .otp { gap: var(--space-2); } .otp__digit { width: 44px; height: 52px; } }

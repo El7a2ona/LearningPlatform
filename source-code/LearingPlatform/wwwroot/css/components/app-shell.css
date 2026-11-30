@@ -1,0 +1,55 @@
+/* Component: application shell for signed-in roles (sidebar + header + content). */
+.app { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+
+.sidebar {
+  display: flex; flex-direction: column; padding: var(--space-4) var(--space-3);
+  background: var(--color-mint); border-right: 2px solid var(--color-navy);
+}
+.sidebar__brand { font-family: var(--font-display); font-size: 34px; line-height: 1; color: var(--color-navy); letter-spacing: .04em; }
+.sidebar__workspace { margin-top: var(--space-4); font-size: 10px; font-weight: 700; letter-spacing: .15em; color: var(--color-navy); }
+.sidebar__role { margin-top: 2px; font-family: var(--font-display); font-size: 20px; color: var(--color-navy); }
+.sidebar__nav { display: flex; flex-direction: column; gap: 6px; margin-top: var(--space-4); }
+.nav-item {
+  display: flex; align-items: center; gap: var(--space-3); padding: 9px var(--space-3);
+  border: var(--border-width) solid transparent; border-radius: var(--radius-control);
+  font-size: var(--text-body); color: var(--color-body);
+}
+.nav-item img { width: 16px; height: 16px; }
+.nav-item__count { margin-left: auto; font-size: 10px; }
+.nav-item--active { background: var(--color-peach); border-color: var(--color-navy); box-shadow: var(--shadow-action); }
+.sidebar__help { margin-top: auto; padding: var(--space-3); border: var(--border-width) solid var(--color-navy); border-radius: var(--radius-card); background: var(--color-canvas); }
+.sidebar__help-title { font-family: var(--font-display); font-size: 22px; line-height: 1.25; color: var(--color-navy); }
+.sidebar__help-text { margin-top: var(--space-2); font-size: var(--text-meta); color: var(--color-muted); }
+.sidebar__help-link { display: inline-block; margin-top: var(--space-2); font-weight: 600; }
+.sidebar__signout { display: flex; align-items: center; gap: var(--space-2); margin-top: var(--space-4); padding-inline: var(--space-2); font-size: var(--text-meta); }
+.sidebar__signout img { width: 14px; height: 14px; }
+
+.app__main { min-width: 0; }
+.app-header {
+  display: flex; align-items: center; justify-content: space-between; min-height: 67px;
+  padding-inline: var(--space-5); border-bottom: 1px solid var(--color-line-soft);
+  font-size: var(--text-meta); color: var(--color-muted);
+}
+.app-header__crumbs strong { color: var(--color-body); }
+.app-header__right { display: flex; align-items: center; gap: var(--space-4); }
+.icon-btn { position: relative; display: grid; place-items: center; width: 34px; height: 34px; border: var(--border-width) solid var(--color-navy); border-radius: var(--radius-control); background: var(--color-white); }
+.icon-btn img { width: 16px; height: 16px; }
+.icon-btn::after { content: ""; position: absolute; top: 5px; right: 5px; width: 5px; height: 5px; border: 1px solid var(--color-navy); border-radius: 50%; background: var(--color-white); }
+.user { display: flex; align-items: center; gap: var(--space-2); font-weight: 700; color: var(--color-body); }
+.avatar { display: grid; place-items: center; width: 28px; height: 28px; border: var(--border-width) solid var(--color-navy); border-radius: 50%; background: var(--color-peach); font-family: var(--font-display); font-size: 13px; font-weight: 400; color: var(--color-navy); }
+.user img { width: 12px; height: 12px; }
+
+.content { padding: var(--space-5); }
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); }
+.page-head__title { font-family: var(--font-display); font-size: var(--text-page); line-height: 1.1; color: var(--color-navy); letter-spacing: .03em; }
+.page-head__lead { margin-top: 6px; font-size: var(--text-body); color: var(--color-muted); }
+.date-pill { padding: 3px 10px; border: 1px solid var(--color-line-soft); border-radius: var(--radius-pill); background: var(--color-white); font-size: var(--text-meta); font-weight: 600; color: var(--color-body); white-space: nowrap; }
+
+@media (max-width: 834px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { border-right: 0; border-bottom: 2px solid var(--color-navy); }
+  .sidebar__nav { flex-direction: row; flex-wrap: wrap; }
+  .sidebar__help { display: none; }
+  .app-header, .content { padding-inline: var(--space-3); }
+  .page-head { flex-direction: column; }
+}
