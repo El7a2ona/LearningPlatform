@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "P/QWtS7gi94=",
+  "dgSpecHash": "w9P+S7YX+u0=",
   "success": true,
-  "projectFilePath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/LearingPlatform/LearingPlatform.csproj",
+  "projectFilePath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/source-code/LearingPlatform/LearingPlatform.csproj",
   "expectedPackageFiles": [
     "/Users/abdelrahman/.nuget/packages/azure.core/1.50.0/azure.core.1.50.0.nupkg.sha512",
     "/Users/abdelrahman/.nuget/packages/azure.identity/1.17.1/azure.identity.1.17.1.nupkg.sha512",

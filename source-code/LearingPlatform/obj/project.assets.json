@@ -3154,11 +3154,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/LearingPlatform/LearingPlatform.csproj",
+      "projectUniqueName": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/source-code/LearingPlatform/LearingPlatform.csproj",
       "projectName": "LearingPlatform",
-      "projectPath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/LearingPlatform/LearingPlatform.csproj",
+      "projectPath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/source-code/LearingPlatform/LearingPlatform.csproj",
       "packagesPath": "/Users/abdelrahman/.nuget/packages/",
-      "outputPath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/LearingPlatform/obj/",
+      "outputPath": "/Users/abdelrahman/Documents/DEPI copy1/DEPI/Final_Project/LearingPlatform/source-code/LearingPlatform/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/abdelrahman/.nuget/NuGet/NuGet.Config"
